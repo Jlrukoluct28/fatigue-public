@@ -1,0 +1,24 @@
+/data/
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Allow only the aggregate tables and frozen settings included in this release.
+/reports/**/*
+!/reports/**/
+!/reports/prereg/frozen.json
+!/reports/bot/metrics_lodo.csv
+!/reports/bot/metrics_lopo.csv
+!/reports/neteasecrowd/metrics_is_error.csv
+!/reports/neteasecrowd/metrics_log_rt.csv
+!/reports/neteasecrowd/metrics_modified_is_error.csv
+!/reports/neteasecrowd/metrics_modified_log_rt.csv
+!/reports/prereg/test_confirmatory.csv
+!/reports/prereg/test_metrics_err.csv
+!/reports/prereg/test_metrics_log_rt.csv
+!/reports/prereg/osf_metrics.csv
+!/reports/prereg/eeg_metrics.csv
+!/reports/prereg/bot_final.csv
+!/reports/research/log.csv
+!/reports/research/nc_anchor_is_error.csv
+!/reports/research/nc_anchor_log_rt.csv

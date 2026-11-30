@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="541" viewBox="0 0 1120 541" role="img" aria-labelledby="title desc">
+<title id="title">Telegram bot: exploratory model comparison</title>
+<desc id="desc">B1 uses the morning fatigue rating. Points show MAE changes with unadjusted 95% participant-bootstrap intervals. MAE change versus B1 (rating points). Negative values favor the model.</desc>
+<rect width="1120" height="541" fill="#ffffff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="28.0" y="37.0" fill="#172b3a" font-size="24" font-weight="700" text-anchor="start">Telegram bot: exploratory model comparison</text>
+<text x="28.0" y="62.0" fill="#475569" font-size="13" font-weight="400" text-anchor="start">B1 uses the morning fatigue rating. Points show MAE changes with unadjusted 95% participant-bootstrap intervals.</text>
+<text x="28.0" y="109.0" fill="#172b3a" font-size="16" font-weight="700" text-anchor="start">Held-out day</text>
+<line x1="230.0" y1="125.0" x2="230.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="230.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.47</text>
+<line x1="304.0" y1="125.0" x2="304.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="304.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.30</text>
+<line x1="378.0" y1="125.0" x2="378.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="378.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.13</text>
+<line x1="452.0" y1="125.0" x2="452.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="452.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.04</text>
+<line x1="526.0" y1="125.0" x2="526.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="526.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.21</text>
+<line x1="435.7" y1="125.0" x2="435.7" y2="467.0" stroke="#64748b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="28.0" y="141.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">B1</text>
+<line x1="435.7" y1="137.0" x2="435.7" y2="137.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="435.7" cy="137.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="165.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">N1</text>
+<line x1="361.2" y1="161.0" x2="440.0" y2="161.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="402.3" cy="161.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="189.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">F_fit</text>
+<line x1="435.7" y1="185.0" x2="510.1" y2="185.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="470.2" cy="185.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="213.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V1</text>
+<line x1="364.3" y1="209.0" x2="440.5" y2="209.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="404.3" cy="209.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="237.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V2</text>
+<line x1="370.8" y1="233.0" x2="444.0" y2="233.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="408.4" cy="233.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="261.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V3</text>
+<line x1="375.2" y1="257.0" x2="458.3" y2="257.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="413.5" cy="257.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="285.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V4</text>
+<line x1="380.8" y1="281.0" x2="461.4" y2="281.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="418.7" cy="281.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="309.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V5</text>
+<line x1="349.5" y1="305.0" x2="445.3" y2="305.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="400.6" cy="305.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="333.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">AR</text>
+<line x1="320.7" y1="329.0" x2="434.8" y2="329.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="374.8" cy="329.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="357.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V10</text>
+<line x1="245.9" y1="353.0" x2="396.9" y2="353.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="322.5" cy="353.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="381.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V7</text>
+<line x1="288.5" y1="377.0" x2="460.5" y2="377.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="378.5" cy="377.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="405.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V6</text>
+<line x1="340.8" y1="401.0" x2="452.2" y2="401.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="398.9" cy="401.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="429.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V9</text>
+<line x1="351.2" y1="425.0" x2="446.6" y2="425.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="401.8" cy="425.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="453.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V8</text>
+<line x1="344.7" y1="449.0" x2="448.8" y2="449.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="399.8" cy="449.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="109.0" fill="#172b3a" font-size="16" font-weight="700" text-anchor="start">Held-out participant</text>
+<line x1="776.0" y1="125.0" x2="776.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="776.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.59</text>
+<line x1="850.0" y1="125.0" x2="850.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="850.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.37</text>
+<line x1="924.0" y1="125.0" x2="924.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="924.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.14</text>
+<line x1="998.0" y1="125.0" x2="998.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="998.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.08</text>
+<line x1="1072.0" y1="125.0" x2="1072.0" y2="467.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="1072.0" y="487.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.31</text>
+<line x1="970.9" y1="125.0" x2="970.9" y2="467.0" stroke="#64748b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="574.0" y="141.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">B1</text>
+<line x1="970.9" y1="137.0" x2="970.9" y2="137.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="970.9" cy="137.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="165.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">N1</text>
+<line x1="956.5" y1="161.0" x2="1027.9" y2="161.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="991.3" cy="161.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="189.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">F_fit</text>
+<line x1="972.9" y1="185.0" x2="1005.6" y2="185.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="989.0" cy="185.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="213.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V1</text>
+<line x1="955.8" y1="209.0" x2="1028.9" y2="209.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="991.8" cy="209.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="237.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V2</text>
+<line x1="958.1" y1="233.0" x2="1031.6" y2="233.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="993.9" cy="233.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="261.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V3</text>
+<line x1="960.1" y1="257.0" x2="1030.2" y2="257.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="995.1" cy="257.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="285.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V4</text>
+<line x1="982.0" y1="281.0" x2="1044.7" y2="281.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="1012.8" cy="281.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="309.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V5</text>
+<line x1="961.1" y1="305.0" x2="1045.7" y2="305.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="1002.3" cy="305.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="333.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">AR</text>
+<line x1="827.3" y1="329.0" x2="932.5" y2="329.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="878.0" cy="329.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="357.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V10</text>
+<line x1="792.2" y1="353.0" x2="910.9" y2="353.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="849.8" cy="353.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="381.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V7</text>
+<line x1="791.9" y1="377.0" x2="970.2" y2="377.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="879.6" cy="377.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="405.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V6</text>
+<line x1="965.6" y1="401.0" x2="1056.1" y2="401.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="1009.8" cy="401.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="429.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V9</text>
+<line x1="967.6" y1="425.0" x2="1046.6" y2="425.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="1006.5" cy="425.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="453.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">V8</text>
+<line x1="961.1" y1="449.0" x2="1045.7" y2="449.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="1002.3" cy="449.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="519.0" fill="#475569" font-size="13" font-weight="400" text-anchor="start">MAE change versus B1 (rating points). Negative values favor the model.</text>
+</g>
+</svg>

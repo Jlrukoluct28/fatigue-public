@@ -1,0 +1,6 @@
+pandas
+numpy
+scipy
+requests
+matplotlib
+plotly

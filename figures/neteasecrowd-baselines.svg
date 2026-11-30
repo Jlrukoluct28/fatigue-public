@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="445" viewBox="0 0 1120 445" role="img" aria-labelledby="title desc">
+<title id="title">NetEaseCrowd: original models and baselines</title>
+<desc id="desc">Chronological split within each worker. Points are estimates and lines are 95% bootstrap intervals. Loss change versus M2 (%). Negative values favor the model.</desc>
+<rect width="1120" height="445" fill="#ffffff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="28.0" y="37.0" fill="#172b3a" font-size="24" font-weight="700" text-anchor="start">NetEaseCrowd: original models and baselines</text>
+<text x="28.0" y="62.0" fill="#475569" font-size="13" font-weight="400" text-anchor="start">Chronological split within each worker. Points are estimates and lines are 95% bootstrap intervals.</text>
+<text x="28.0" y="109.0" fill="#172b3a" font-size="16" font-weight="700" text-anchor="start">Errors · log loss</text>
+<line x1="230.0" y1="125.0" x2="230.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="230.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.14</text>
+<line x1="304.0" y1="125.0" x2="304.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="304.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="378.0" y1="125.0" x2="378.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="378.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.44</text>
+<line x1="452.0" y1="125.0" x2="452.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="452.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.73</text>
+<line x1="526.0" y1="125.0" x2="526.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="526.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">1.02</text>
+<line x1="265.0" y1="125.0" x2="265.0" y2="371.0" stroke="#64748b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="28.0" y="141.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M0 worker baseline</text>
+<line x1="425.6" y1="137.0" x2="510.1" y2="137.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="469.5" cy="137.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="165.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M1 + task difficulty</text>
+<line x1="263.7" y1="161.0" x2="264.6" y2="161.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="264.1" cy="161.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="189.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M2 + shift task count</text>
+<line x1="265.0" y1="185.0" x2="265.0" y2="185.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="265.0" cy="185.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="213.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M3 + shift minutes</text>
+<line x1="257.1" y1="209.0" x2="264.8" y2="209.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="260.9" cy="209.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="237.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_slide (rest in minutes)</text>
+<line x1="249.7" y1="233.0" x2="266.3" y2="233.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="258.9" cy="233.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="261.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_slide (rest in hours)</text>
+<line x1="249.3" y1="257.0" x2="266.2" y2="257.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="258.7" cy="257.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="285.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4 formula</text>
+<line x1="249.8" y1="281.0" x2="266.0" y2="281.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="258.7" cy="281.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="309.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_noR</text>
+<line x1="249.8" y1="305.0" x2="265.9" y2="305.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="258.7" cy="305.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="333.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_nof</text>
+<line x1="249.1" y1="329.0" x2="266.5" y2="329.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="258.7" cy="329.0" r="3.4" fill="#64748b"/>
+<text x="28.0" y="357.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M5 formula + worker-specific slope</text>
+<line x1="245.9" y1="353.0" x2="274.1" y2="353.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="260.0" cy="353.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="109.0" fill="#172b3a" font-size="16" font-weight="700" text-anchor="start">Response time · MSE of log time</text>
+<line x1="776.0" y1="125.0" x2="776.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="776.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">-0.10</text>
+<line x1="850.0" y1="125.0" x2="850.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="850.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.36</text>
+<line x1="924.0" y1="125.0" x2="924.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="924.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">0.83</text>
+<line x1="998.0" y1="125.0" x2="998.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="998.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">1.29</text>
+<line x1="1072.0" y1="125.0" x2="1072.0" y2="371.0" stroke="#dde7eb" stroke-width="1"/>
+<text x="1072.0" y="391.0" fill="#475569" font-size="11" font-weight="400" text-anchor="middle">1.75</text>
+<line x1="791.9" y1="125.0" x2="791.9" y2="371.0" stroke="#64748b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="574.0" y="141.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M0 worker baseline</text>
+<line x1="918.6" y1="137.0" x2="1034.9" y2="137.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="977.6" cy="137.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="165.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M1 + task difficulty</text>
+<line x1="808.4" y1="161.0" x2="911.6" y2="161.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="855.2" cy="161.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="189.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M2 + shift task count</text>
+<line x1="791.9" y1="185.0" x2="791.9" y2="185.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="791.9" cy="185.0" r="3.4" fill="#64748b"/>
+<text x="574.0" y="213.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M3 + shift minutes</text>
+<line x1="805.0" y1="209.0" x2="932.5" y2="209.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="864.8" cy="209.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="237.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_slide (rest in minutes)</text>
+<line x1="801.8" y1="233.0" x2="876.0" y2="233.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="837.7" cy="233.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="261.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_slide (rest in hours)</text>
+<line x1="801.3" y1="257.0" x2="875.6" y2="257.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="837.3" cy="257.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="285.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4 formula</text>
+<line x1="803.7" y1="281.0" x2="885.2" y2="281.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="842.4" cy="281.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="309.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_noR</text>
+<line x1="803.5" y1="305.0" x2="884.3" y2="305.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="842.0" cy="305.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="333.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M4_nof</text>
+<line x1="801.4" y1="329.0" x2="876.5" y2="329.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="837.8" cy="329.0" r="3.4" fill="#136c83"/>
+<text x="574.0" y="357.0" fill="#172b3a" font-size="12" font-weight="400" text-anchor="start">M5 formula + worker-specific slope</text>
+<line x1="811.7" y1="353.0" x2="1056.1" y2="353.0" stroke="#136c83" stroke-width="2"/>
+<circle cx="921.5" cy="353.0" r="3.4" fill="#136c83"/>
+<text x="28.0" y="423.0" fill="#475569" font-size="13" font-weight="400" text-anchor="start">Loss change versus M2 (%). Negative values favor the model.</text>
+</g>
+</svg>
